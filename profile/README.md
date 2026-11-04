@@ -34,6 +34,9 @@ be mildly embarrassing to recommend to a coworker.
 | [**Poopterm**](https://github.com/poopware-laboratories/poopterm) | Terminal Emulation | A terminal that is anything but crap. | Rust | AGPL-3.0 |
 | [**neocaca**](https://github.com/poopware-laboratories/neocaca) | Text Editing | A modal editor that types at 10,000 cursors without breaking a sweat. | Zig | AGPL-3.0 |
 | [**SoC Genius**](https://github.com/poopware-laboratories/SoC-Genius) | Legacy Apple Archaeology | Tells your jailbroken iPhone what it's made of. | Objective-C | MIT |
+| [**CacaExplorer**](https://github.com/poopware-laboratories/CacaExplorer) | Legacy Android Archaeology | A file manager for Android 3.2.1 Honeycomb. | Java | AGPL-3.0 |
+| [**nuraxoom**](https://github.com/poopware-laboratories/nuraxoom) | Device Ports | Nura (postmarketOS-based Linux) on the Motorola Xoom. | Shell | GPL-2.0 |
+| [**droidian-amar_row**](https://github.com/poopware-laboratories/droidian-amar_row) | Device Ports | Droidian for the Lenovo Tab M10 HD (2nd gen). | Python | |
 | [**pooplabs-apt-repo**](https://github.com/poopware-laboratories/pooplabs-apt-repo) | Plumbing & Logistics | Where all of the above ends up. | Shell | |
 
 ### 💩 Poopterm
@@ -79,6 +82,23 @@ core layout, GPU, process node, RAM, battery, thermals, live accelerometer.
 - Comes with a CPU-Z Classic theme, for the nostalgic
 
 Not affiliated with Apple. Apple has not been informed.
+
+### 📱 CacaExplorer
+
+A file manager for Android 3.2.1 Honeycomb, because tablets from that era
+deserve a file manager too. Written in Java, with build and SDK setup scripts
+included in the repository.
+
+### 🛟 nuraxoom
+
+Nura, a postmarketOS-based Linux, running on the Motorola Xoom. A community
+device port with its own kernel, boot image, rootfs and installer.
+
+### 🧭 droidian-amar_row
+
+Droidian (Debian + libhybris/Halium) ported to the Lenovo Tab M10 HD (2nd gen),
+covering both the LTE and Wi-Fi revisions. Built on the Lenovo Android 11 kernel
+sources, with the boot image and rootfs verified against a working port.
 
 ### 🚽 pooplabs-apt-repo
 

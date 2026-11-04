@@ -122,8 +122,8 @@ https://poopware-laboratories.github.io/pooplabs-apt-repo/
 ## Personnel
 
 <p>
-  <a href="https://github.com/vx9k"><img src="https://github.com/vx9k.png?size=96" width="48" alt="vx9k"></a>
   <a href="https://github.com/vgs499p"><img src="https://github.com/vgs499p.png?size=96" width="48" alt="vgs499p"></a>
+  <a href="https://github.com/vx9k"><img src="https://github.com/vx9k.png?size=96" width="48" alt="vx9k"></a>
   <a href="https://github.com/meowzerskittycat"><img src="https://github.com/meowzerskittycat.png?size=96" width="48" alt="meowzerskittycat"></a>
   <a href="https://github.com/flowatach"><img src="https://github.com/flowatach.png?size=96" width="48" alt="flowatach"></a>
 </p>

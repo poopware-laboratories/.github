@@ -147,20 +147,22 @@ class GitHub:
 
 
 def load_members(gh: GitHub, org: str, cfg: dict) -> list[dict]:
-    members = {m["databaseId"]: m for m in gh.paginate(MEMBERS_QUERY, "membersWithRole", org=org)}
     if gh.is_org_member(org):
+        members = {m["databaseId"]: m for m in gh.paginate(MEMBERS_QUERY, "membersWithRole", org=org)}
         print(f"members: full list from GitHub ({len(members)})", file=sys.stderr)
     else:
-        # Only public members are visible; add the configured fallback IDs.
-        print(f"members: {len(members)} public, adding config fallback "
+        # A token outside the org (such as the Actions GITHUB_TOKEN) can't use
+        # membersWithRole and sees only public members, so add the fallback IDs.
+        public = gh.rest(f"/orgs/{org}/public_members?per_page=100")
+        ids = [u["id"] for u in public] + [i for i in cfg.get("fallback", []) if i not in {u["id"] for u in public}]
+        print(f"members: {len(public)} public plus config fallback "
               "(set ORG_READ_TOKEN for the full list)", file=sys.stderr)
-        for uid in cfg.get("fallback", []):
-            if uid in members:
-                continue
+        members = {}
+        for uid in ids:
             try:
                 user = gh.rest(f"/user/{uid}")
             except urllib.error.HTTPError as err:
-                warn(f"fallback member {uid}: {err}")
+                warn(f"member {uid}: {err}")
                 continue
             members[uid] = {"databaseId": uid, "login": user["login"],
                             "name": user.get("name"), "url": user["html_url"]}

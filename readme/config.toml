@@ -1,0 +1,225 @@
+# Settings for readme/generate.py, which writes profile/README.md.
+#
+# Nothing here has to be updated when a repository or a member is added,
+# renamed or removed: the generator reads all of that from GitHub. This file
+# only holds what GitHub cannot know: emoji, blurbs, divisions and ordering.
+
+org = "poopware-laboratories"
+
+# Shown in the header after location, founding date, personnel and project counts.
+header_extra = "0 lawsuits to date"
+
+[members]
+# Who appears first in Personnel, by GitHub user ID (IDs survive username
+# changes). Members not listed here follow, sorted by username.
+order = [
+  342574562, # vgs499p
+  261531131, # vx9k
+  263693728, # meowzerskittycat
+  338036902, # nnaenara
+]
+
+# GitHub only shows private org members to a token with read:org. Without the
+# ORG_READ_TOKEN secret, the generator lists public members plus these IDs.
+# With the secret, this list is ignored and membership comes from GitHub.
+fallback = [342574562, 261531131, 263693728, 338036902]
+
+# User IDs never shown (bots, alts).
+hidden = []
+
+[repos]
+# Skipped unless listed with include = true. Private repos are never shown.
+exclude_names = [".github"]
+include_forks = false
+include_archived = true # archived repos are listed, marked as archived
+
+# Divisions, in display order. A repo appears in the first division that names
+# it. Repos named in no division go to `unsorted`, so new repos show up on
+# their own without anyone touching this file.
+[[divisions]]
+name = "Terminal Emulation & Text Editing"
+repos = ["poopterm", "caca"]
+
+[[divisions]]
+name = "Mobile Linux"
+repos = ["pShellMaterial", "pshell-kit", "flick", "nuraxoom", "droidian-amar_row"]
+
+[[divisions]]
+name = "Operating Systems"
+repos = ["foxbat", "pooplinux", "plop", "poopsuite", "linux"]
+
+[[divisions]]
+name = "Legacy Hardware Archaeology"
+repos = ["SoC-Genius", "CacaExplorer"]
+
+[[divisions]]
+name = "Plumbing & Logistics"
+repos = ["pooplabs-apt-repo"]
+
+[unsorted]
+name = "Fresh From the Lab"
+note = "New arrivals the board has not yet assigned to a division."
+emoji = "🧪"
+
+# Per-repo extras, keyed by repo name. `id` is the repo's GitHub ID: when it is
+# set, a rename on GitHub is followed automatically. Every field is optional.
+#   display  name shown instead of the repo name
+#   emoji    shown before the name
+#   tagline  one sentence for the table, instead of the GitHub description
+#   blurb    markdown for the product's section, instead of the description
+#   license  SPDX id, when GitHub cannot detect it
+#   include  true to show a fork or an excluded repo
+#   hidden   true to leave the repo out
+
+[repo.poopterm]
+id = 1419241437
+display = "Poopterm"
+emoji = "💩"
+tagline = "A terminal that is anything but crap."
+blurb = """
+Our flagship. A fast terminal emulator for Linux, macOS and FreeBSD, Linux
+phones, and sideloaded iPhones and iPads. It has its own Vulkan renderer,
+escape-sequence parser, font engine and image decoders, because borrowing
+someone else's felt unsanitary.
+
+Sixel and kitty graphics, the kitty keyboard protocol, SIMD parsing, tabs,
+themes and shell integration. Available via Homebrew, APT, RPM, a PKGBUILD,
+or a source build. The benchmark numbers are in
+[`docs/performance.md`](https://github.com/poopware-laboratories/poopterm/blob/main/docs/performance.md),
+including the ones we lose.
+"""
+
+[repo.caca]
+id = 1428371875
+emoji = "🧻"
+tagline = "A modal editor that selects first and asks questions later."
+blurb = """
+*"Caca" is Portuguese for exactly what you think it is.*
+
+A terminal code editor in Zig with Kakoune-style keys: select first, then act.
+Multiple selections, regex search, undo, several buffers and atomic saves, so a
+crash never eats your file. It ships with bounds checks on and is still fast.
+
+Pull requests must carry **three lines of tests for every line of code**. This
+is enforced by CI. HR has received complaints. The roadmap lives in
+[`TODO.md`](https://github.com/poopware-laboratories/caca/blob/main/TODO.md).
+"""
+
+[repo.pShellMaterial]
+id = 1495432040
+emoji = "🪠"
+tagline = "An Android-style Material 3 shell for Linux phones and tablets."
+blurb = """
+An Android-style Material 3 shell for Linux phones and tablets: home screen,
+app drawer, lock screen, quick settings, notifications and a touch keyboard,
+in one small Rust program that is also its own Wayland server. It needs no
+graphics chip, which the Motorola Xoom in our drawer appreciates.
+"""
+
+[repo.pshell-kit]
+id = 1497859165
+emoji = "🧰"
+tagline = "The toolkit pShellMaterial's apps are built with."
+blurb = """
+The toolkit pShellMaterial's apps are made with. The same app runs inside the
+shell, drawn by it, and as an ordinary window on any Wayland desktop.
+"""
+
+[repo.flick]
+id = 1497859254
+emoji = "📺"
+tagline = "YouTube without an account, through Invidious or Piped."
+
+[repo.nuraxoom]
+id = 1442289872
+emoji = "🛟"
+tagline = "Nura (postmarketOS-based Linux) on the Motorola Xoom."
+blurb = """
+Nura, a postmarketOS-based Linux, running on the Motorola Xoom. A community
+device port with its own kernel, boot image, rootfs and installer.
+"""
+
+[repo.droidian-amar_row]
+id = 1443316429
+emoji = "🧭"
+tagline = "Droidian for the Lenovo Tab M10 HD (2nd gen)."
+blurb = """
+Droidian (Debian + libhybris/Halium) ported to the Lenovo Tab M10 HD (2nd gen),
+covering both the LTE and Wi-Fi revisions, built on Lenovo's Android 11 kernel
+sources.
+"""
+
+[repo.foxbat]
+id = 1486418078
+display = "Foxbat"
+emoji = "✈️"
+tagline = "As easy as a Chromebook. As open as Linux."
+blurb = """
+**As easy as a Chromebook. As open as Linux.** A free operating system that
+looks and works like ChromeOS, runs any Linux app, and doesn't need a Google
+account. Gentoo lives underneath for anyone who wants to tinker. Nobody has to.
+"""
+
+[repo.pooplinux]
+id = 1443040623
+display = "Poop Linux"
+emoji = "🐧"
+tagline = "A from-scratch Linux distribution."
+blurb = """
+A from-scratch Linux distribution assembled from the Laboratories' own parts:
+our kernel fork, our init, our package manager. Pre-alpha. The first milestone
+is a text console that boots in QEMU.
+"""
+
+[repo.plop]
+id = 1443059693
+emoji = "📦"
+tagline = "The package manager for Poop Linux."
+
+[repo.poopsuite]
+id = 1335743126
+emoji = "🥾"
+
+[repo.linux]
+id = 1443044598
+emoji = "🌽"
+include = true
+license = "GPL-2.0"
+tagline = "Our fork of the Linux kernel, poopified."
+
+[repo.SoC-Genius]
+id = 1425023148
+display = "SoC Genius"
+emoji = "🔬"
+tagline = "Tells your jailbroken iPhone what it's made of."
+blurb = """
+A hardware information app for jailbroken iPhone, iPad and iPod touch: model,
+SoC, core layout, GPU, process node, RAM, battery and thermals.
+
+- **Classic** build: ARMv7, iOS 6, for the 32-bit devices in your drawer
+- **SoC Genius 64**: ARM64, with a CPU-Z Classic theme for the nostalgic
+
+Not affiliated with Apple. Apple has not been informed.
+"""
+
+[repo.CacaExplorer]
+id = 1438997603
+emoji = "📱"
+blurb = """
+A file manager for Android 3.2.1 Honeycomb, because tablets from that era
+deserve a file manager too.
+"""
+
+[repo.pooplabs-apt-repo]
+id = 1425949744
+emoji = "🚽"
+tagline = "Where all of the above ends up."
+blurb = """
+The Laboratories' distribution pipeline. A flat APT feed serving both Debian
+and Cydia packages, rebuilt hourly and published to GitHub Pages.
+
+```sh
+# Debian / Ubuntu, or paste the URL into Cydia, Sileo or Zebra
+https://poopware-laboratories.github.io/pooplabs-apt-repo/
+```
+"""

@@ -34,9 +34,9 @@ be mildly embarrassing to recommend to a coworker.
 |---|---|---|---|---|---|
 | [**Poopterm**](https://github.com/poopware-laboratories/poopterm) | Terminal Emulation & Text Editing | A terminal that is anything but crap. | Rust | AGPL-3.0 | [v26.12.2](https://github.com/poopware-laboratories/poopterm/releases/tag/v26.12.2) |
 | [**caca**](https://github.com/poopware-laboratories/caca) | Terminal Emulation & Text Editing | A modal editor that selects first and asks questions later. | Zig | AGPL-3.0 | — |
-| [**pShellMaterial**](https://github.com/poopware-laboratories/pShellMaterial) | Mobile Linux | An Android-style Material 3 shell for Linux phones and tablets. | Rust | AGPL-3.0 | [v26.12.4](https://github.com/poopware-laboratories/pShellMaterial/releases/tag/v26.12.4) |
+| [**pShellMaterial**](https://github.com/poopware-laboratories/pShellMaterial) | Mobile Linux | An Android-style Material 3 shell for Linux phones and tablets. | Rust | AGPL-3.0 | [v26.12.5](https://github.com/poopware-laboratories/pShellMaterial/releases/tag/v26.12.5) |
 | [**pshell-kit**](https://github.com/poopware-laboratories/pshell-kit) | Mobile Linux | The toolkit pShellMaterial's apps are built with. | Rust | AGPL-3.0 | — |
-| [**flick**](https://github.com/poopware-laboratories/flick) | Mobile Linux | YouTube without an account, through Invidious or Piped. | — | — | — |
+| [**flick**](https://github.com/poopware-laboratories/flick) | Mobile Linux | YouTube without an account, through Invidious or Piped. | Rust | AGPL-3.0 | — |
 | [**nuraxoom**](https://github.com/poopware-laboratories/nuraxoom) | Mobile Linux | Nura (postmarketOS-based Linux) on the Motorola Xoom. | Shell | GPL-2.0 | [0.5.0](https://github.com/poopware-laboratories/nuraxoom/releases/tag/0.5.0) |
 | [**droidian-amar_row**](https://github.com/poopware-laboratories/droidian-amar_row) | Mobile Linux | Droidian for the Lenovo Tab M10 HD (2nd gen). | Python | — | — |
 | [**Foxbat**](https://github.com/poopware-laboratories/foxbat) | Operating Systems | As easy as a Chromebook. As open as Linux. | Python | — | — |
@@ -88,7 +88,7 @@ app drawer, lock screen, quick settings, notifications and a touch keyboard,
 in one small Rust program that is also its own Wayland server. It needs no
 graphics chip, which the Motorola Xoom in our drawer appreciates.
 
-<sub>[`poopware-laboratories/pShellMaterial`](https://github.com/poopware-laboratories/pShellMaterial) &nbsp;·&nbsp; Rust &nbsp;·&nbsp; AGPL-3.0 &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; latest release [v26.12.4](https://github.com/poopware-laboratories/pShellMaterial/releases/tag/v26.12.4)</sub>
+<sub>[`poopware-laboratories/pShellMaterial`](https://github.com/poopware-laboratories/pShellMaterial) &nbsp;·&nbsp; Rust &nbsp;·&nbsp; AGPL-3.0 &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; latest release [v26.12.5](https://github.com/poopware-laboratories/pShellMaterial/releases/tag/v26.12.5)</sub>
 
 #### 🧰 pshell-kit
 
@@ -101,7 +101,7 @@ shell, drawn by it, and as an ordinary window on any Wayland desktop.
 
 Flick: YouTube through an Invidious or Piped server, without an account. Comes with pShellMaterial, runs on any Linux desktop
 
-<sub>[`poopware-laboratories/flick`](https://github.com/poopware-laboratories/flick) &nbsp;·&nbsp; ★ 0</sub>
+<sub>[`poopware-laboratories/flick`](https://github.com/poopware-laboratories/flick) &nbsp;·&nbsp; Rust &nbsp;·&nbsp; AGPL-3.0 &nbsp;·&nbsp; ★ 0</sub>
 
 #### 🛟 nuraxoom
 

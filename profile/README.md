@@ -77,7 +77,7 @@ Pull requests must carry **three lines of tests for every line of code**. This
 is enforced by CI. HR has received complaints. The roadmap lives in
 [`TODO.md`](https://github.com/poopware-laboratories/caca/blob/main/TODO.md).
 
-<sub>[`poopware-laboratories/caca`](https://github.com/poopware-laboratories/caca) &nbsp;·&nbsp; Zig &nbsp;·&nbsp; AGPL-3.0 &nbsp;·&nbsp; ★ 2</sub>
+<sub>[`poopware-laboratories/caca`](https://github.com/poopware-laboratories/caca) &nbsp;·&nbsp; Zig &nbsp;·&nbsp; AGPL-3.0 &nbsp;·&nbsp; ★ 3</sub>
 
 ### Mobile Linux
 

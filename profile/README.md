@@ -88,7 +88,7 @@ app drawer, lock screen, quick settings, notifications and a touch keyboard,
 in one small Rust program that is also its own Wayland server. It needs no
 graphics chip, which the Motorola Xoom in our drawer appreciates.
 
-<sub>[`poopware-laboratories/pShellMaterial`](https://github.com/poopware-laboratories/pShellMaterial) &nbsp;·&nbsp; Rust &nbsp;·&nbsp; AGPL-3.0 &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; latest release [v26.12.5](https://github.com/poopware-laboratories/pShellMaterial/releases/tag/v26.12.5)</sub>
+<sub>[`poopware-laboratories/pShellMaterial`](https://github.com/poopware-laboratories/pShellMaterial) &nbsp;·&nbsp; Rust &nbsp;·&nbsp; AGPL-3.0 &nbsp;·&nbsp; ★ 2 &nbsp;·&nbsp; latest release [v26.12.5](https://github.com/poopware-laboratories/pShellMaterial/releases/tag/v26.12.5)</sub>
 
 #### 🧰 pshell-kit
 
